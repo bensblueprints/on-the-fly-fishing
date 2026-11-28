@@ -47,6 +47,27 @@ export default function RootLayout({
       lang="en"
       className={`${playfair.variable} ${raleway.variable} h-full antialiased`}
     >
+      <head>
+        <script
+          id="peek-booking-config"
+          type="text/javascript"
+          dangerouslySetInnerHTML={{
+            __html: `(function(config) {
+  window._peekConfig = config || {};
+  var idPrefix = 'peek-book-button';
+  var id = idPrefix+'-js'; if (document.getElementById(id)) return;
+  var head = document.getElementsByTagName('head')[0];
+  var el = document.createElement('script'); el.id = id;
+  var date = new Date; var stamp = date.getMonth()+"-"+date.getDate();
+  var basePath = "https://js.peek.com";
+  el.src = basePath + "/widget_button.js?ts="+stamp;
+  head.appendChild(el); id = idPrefix+'-css'; el = document.createElement('link'); el.id = id;
+  el.href = basePath + "/widget_button.css?ts="+stamp;
+  el.rel="stylesheet"; el.type="text/css"; head.appendChild(el);
+})({key: 'e093d719-2613-4a7c-b958-7b9039203c36'});`,
+          }}
+        />
+      </head>
       <body className="grain min-h-full flex flex-col">{children}</body>
     </html>
   );
