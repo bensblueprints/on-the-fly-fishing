@@ -9,6 +9,8 @@ import { Phone, Mail, MapPin, Clock, Anchor } from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);
 
+const bookingUrl = "https://book.peek.com/s/e093d719-2613-4a7c-b958-7b9039203c36/1zpJd";
+
 export default function BookingCTA() {
   const sectionRef = useRef<HTMLDivElement>(null);
 
@@ -99,9 +101,9 @@ export default function BookingCTA() {
           </div>
         </div>
 
-        <a href="tel:9283804504" className="btn-primary text-base cursor-pointer">
+        <a href={bookingUrl} className="btn-primary text-base cursor-pointer">
           <Anchor className="w-5 h-5" />
-          Call to Book Your Trip
+          Book Your Trip
         </a>
       </div>
     </section>

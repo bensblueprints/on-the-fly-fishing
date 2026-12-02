@@ -14,6 +14,8 @@ const navLinks = [
   { label: "Contact", href: "#contact" },
 ];
 
+const bookingUrl = "https://book.peek.com/s/e093d719-2613-4a7c-b958-7b9039203c36/1zpJd";
+
 export default function Navigation() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -76,7 +78,7 @@ export default function Navigation() {
               (928) 380-4504
             </a>
             <a
-              href="#contact"
+              href={bookingUrl}
               className="hidden lg:inline-flex btn-primary cursor-pointer"
             >
               <Anchor className="w-4 h-4" />
@@ -117,12 +119,12 @@ export default function Navigation() {
               </motion.a>
             ))}
             <a
-              href="tel:9283804504"
+              href={bookingUrl}
               onClick={() => setMobileOpen(false)}
               className="cursor-pointer mt-4 btn-primary"
             >
-              <Phone className="w-4 h-4" />
-              (928) 380-4504
+              <Anchor className="w-4 h-4" />
+              Book Now
             </a>
           </motion.div>
         )}

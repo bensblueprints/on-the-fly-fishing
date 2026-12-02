@@ -6,6 +6,8 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ChevronDown, Anchor } from "lucide-react";
 
+const bookingUrl = "https://book.peek.com/s/e093d719-2613-4a7c-b958-7b9039203c36/1zpJd";
+
 export default function Hero() {
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -57,7 +59,7 @@ export default function Hero() {
         </p>
 
         <div className="hero-cta opacity-0 flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a href="#contact" className="btn-primary cursor-pointer">
+          <a href={bookingUrl} className="btn-primary cursor-pointer">
             <Anchor className="w-4 h-4" />
             Book Your Trip
           </a>

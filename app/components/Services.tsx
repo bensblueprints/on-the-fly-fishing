@@ -10,6 +10,8 @@ import { Crosshair, Fish, Calendar, DollarSign, ArrowRight } from "lucide-react"
 
 gsap.registerPlugin(ScrollTrigger);
 
+const bookingUrl = "https://book.peek.com/s/e093d719-2613-4a7c-b958-7b9039203c36/1zpJd";
+
 const trips = [
   {
     id: "shark",
@@ -185,7 +187,7 @@ export default function Services() {
                   </div>
 
                   <a
-                    href="#contact"
+                    href={bookingUrl}
                     className={`inline-flex items-center gap-2 mt-8 btn-primary cursor-pointer ${reversed ? "lg:ml-auto" : ""}`}
                   >
                     Book This Trip

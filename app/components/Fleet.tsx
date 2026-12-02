@@ -10,6 +10,8 @@ import { Gauge, Users, Ruler, ArrowRight } from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);
 
+const bookingUrl = "https://book.peek.com/s/e093d719-2613-4a7c-b958-7b9039203c36/1zpJd";
+
 const boats = [
   {
     name: "Ragged Edge",
@@ -152,7 +154,7 @@ export default function Fleet() {
                     </div>
                   ))}
                 </div>
-                <a href="#contact" className="inline-flex items-center gap-2 btn-primary cursor-pointer">
+                <a href={bookingUrl} className="inline-flex items-center gap-2 btn-primary cursor-pointer">
                   Book This Vessel
                   <ArrowRight className="w-4 h-4" />
                 </a>
