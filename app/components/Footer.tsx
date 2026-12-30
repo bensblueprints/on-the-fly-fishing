@@ -120,6 +120,11 @@ export default function Footer() {
             San Diego Mako Shark Fly Fishing
           </p>
         </div>
+        <p className="mt-5 text-center text-xs text-barnacle">
+          <a href="https://adventureguidemedia.com/websites-fishing-guides" rel="nofollow" className="underline underline-offset-4 hover:text-sunset-gold">
+            Fishing Guide Web Design and Marketing by Adventure Guide Media
+          </a>
+        </p>
       </div>
     </footer>
   );
